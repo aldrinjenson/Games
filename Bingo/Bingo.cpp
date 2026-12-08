@@ -35,14 +35,14 @@ void random_gen(int s[][6])
 {
     randomize();
     int sack[25],k=0,pos;
-    for(i=0;i<26;i++)
+    for(i=0;i<25;i++)
         sack[i]=i+1;
     for(i=0;i<5;i++)
         for(j=0;j<5;j++)
         {
             pos=random(25-k);
             s[i][j]=sack[pos];
-            sack[pos]=sack[25-k];
+            sack[pos]=sack[24-k];
             k++;
         }
 }

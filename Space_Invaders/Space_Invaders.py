@@ -40,7 +40,7 @@ class Enemy_class:
     def __init__(self):
         self.image = pygame.image.load('enemy.png')
         self.x = randint(0, width - 64)
-        self.y = randint(50, height / 2 - 100)
+        self.y = randint(50, height // 2 - 100)
         self.x_change = 4
         self.y_change = 40
 
@@ -124,7 +124,7 @@ while running:
             if bullet_x in range(x, x + 64) and bullet_y in range(y, y + 64):
                 score_value += 5
                 enemy[i].x = randint(0, width - 64)
-                enemy[i].y = randint(50, height / 2 - 100)
+                enemy[i].y = randint(50, height // 2 - 100)
 
     # Bullet controls
     if bullet_y <= 0:
